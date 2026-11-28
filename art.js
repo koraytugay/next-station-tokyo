@@ -21,7 +21,7 @@
   };
   const mini = (shape, x, y) => `<g transform="translate(${x - 15} ${y - 15}) scale(.3)">${SHAPE[shape].replace(/stroke-width="9"/, 'stroke-width="11"')}</g>`;
   // the four symbols joined by a cross: the "any symbol" joker
-  const JOKER4 = `<path d="M27 27L73 73M73 27L27 73" stroke="${NAVY}" stroke-width="7" stroke-linecap="round"/>
+  const JOKER4 = `<path d="M27 27L73 73M73 27L27 73" stroke="${WHITE}" stroke-width="7" stroke-linecap="round"/>
     ${[[27, 27], [73, 27], [27, 73], [73, 73]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="19" fill="${WHITE}" stroke="${NAVY}" stroke-width="3"/>`).join('')}
     ${mini('square', 27, 27)}${mini('triangle', 73, 27)}${mini('pentagon', 27, 73)}${mini('circle', 73, 73)}`;
   // a white tile with two green tracks side by side and a magnifier: the Double Rail Track
