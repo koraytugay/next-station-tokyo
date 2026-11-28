@@ -183,12 +183,12 @@ main { position: relative; flex: 1; display: flex; align-items: center; justify-
 
 /* Confirm dialog */
 .dialog {
-  width: min(92vw, 400px); background: var(--lemon); color: var(--ink); border: 5px solid #fff; border-radius: 20px;
+  width: min(92vw, 400px); background: #fff; color: var(--ink); border: 5px solid #fff; border-radius: 20px;
   overflow: hidden; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,.6); animation: pop .25s cubic-bezier(.2,.9,.3,1.2);
 }
 @keyframes pop { from { transform: scale(.85); } to { transform: none; } }
-/* the header of the dialog is a tiny Street card: teal skyline over the red and navy kerb */
-.dialog-band { height: 76px; background: url('skyline.svg') center bottom / auto 72px no-repeat, var(--lemon); border-bottom: 7px solid var(--kerb); box-shadow: 0 3px 0 var(--ink); box-sizing: content-box; }
+/* the header of the dialog is the Japanese flag: white, a red sun, white */
+.dialog-band { height: 96px; background: radial-gradient(circle at 50% 50%, #bc002d 0 34px, #fff 35px); }
 .dialog h2 { font-size: 1.6rem; text-transform: uppercase; letter-spacing: .06em; margin: 20px 16px 10px; color: var(--ink); text-shadow: none; }
 .dialog p { font-size: 1.05rem; margin: 0 20px 20px; font-weight: 500; }
 .dialog-buttons { display: flex; gap: 12px; justify-content: center; padding: 0 20px 22px; }
